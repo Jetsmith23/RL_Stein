@@ -1,0 +1,10 @@
+# Ignore all trained model weights
+*.zip
+*.pkl
+
+# Ignore TensorBoard logging directories
+*tensorboard/
+
+# Ignore python cache files
+__pycache__/
+*.pyc
